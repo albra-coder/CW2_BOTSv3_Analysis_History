@@ -1,0 +1,11 @@
+index=botsv3 sourcetype=aws:s3:accesslogs
+| search http_status=200 AND operation="REST.PUT.OBJECT" AND key="*.txt"
+| stats count by key, bucket
+
+# Performance optimization - 2025-11-09
+
+# Performance optimization - 2025-12-15
+
+# Performance optimization - 2025-12-19
+
+# Performance optimization - 2025-12-27

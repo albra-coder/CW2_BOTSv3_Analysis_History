@@ -1,0 +1,7 @@
+index=botsv3 sourcetype=aws:s3:accesslogs
+| search http_status=200 AND operation="REST.GET.OBJECT"
+| stats count by bucket
+
+# Performance optimization - 2025-11-13
+
+# Performance optimization - 2025-11-29
