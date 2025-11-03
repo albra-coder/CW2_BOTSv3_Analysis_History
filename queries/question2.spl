@@ -4,3 +4,4 @@ index=botsv3 sourcetype=aws:cloudtrail
 | stats count by userIdentity.userName, eventName
 
 # Performance optimization - 2025-12-11
+
