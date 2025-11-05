@@ -1,3 +1,4 @@
+Add SPL query for Q4 - Public S3 bucket misconfiguration Event ID
 index=botsv3 sourcetype=aws:cloudtrail
 | search eventName="PutBucketAcl"
 | head 1
