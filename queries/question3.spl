@@ -5,3 +5,4 @@ index=botsv3 sourcetype=inventory
 | stats values(processor_count) by host
 
 # Performance optimization - 2025-12-07
+
