@@ -1,3 +1,4 @@
+Add query documentation section
 Update README with project overview
 index=botsv3 sourcetype=aws:s3:accesslogs
 | search http_status=200 AND operation="REST.PUT.OBJECT" AND key="*.txt"
