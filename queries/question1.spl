@@ -3,3 +3,4 @@ index=botsv3 sourcetype=aws:cloudtrail
 | where usernames!=""
 | table eventName, usernames
 
+
